@@ -466,64 +466,23 @@
       position:relative;
     }
 
-    .mockup-top{
-      background:linear-gradient(135deg,#132126,#22353d);
-      color:white;
-      border-radius:26px;
-      padding:34px;
-      min-height:360px;
-      display:flex;
-      flex-direction:column;
-      justify-content:space-between;
-      position:relative;
-      overflow:hidden;
-      border:1px solid rgba(255,255,255,.05);
-    }
-
-    .mockup-top::after{
-      content:"";
-      position:absolute;
-      width:230px;
-      height:230px;
-      border-radius:999px;
-      background:rgba(73,197,182,.15);
-      right:-70px;
-      top:-70px;
-    }
-
-    .mockup-top h3{
-      font-family:var(--serif);
-      font-size:42px;
-      line-height:1;
-      max-width:360px;
-      z-index:2;
-    }
-
-    .mockup-top p{
-      color:rgba(255,255,255,.72);
-      max-width:360px;
-      z-index:2;
-      line-height:1.6;
-    }
-
-    .mockup-list{
-      display:grid;
-      gap:12px;
-      margin-top:18px;
-    }
-
-    .mockup-item{
+    .produto-real{
+      padding:18px;
       display:flex;
       align-items:center;
-      justify-content:space-between;
-      gap:16px;
-      background:rgba(255,255,255,.04);
-      border:1px solid rgba(255,255,255,.06);
-      border-radius:18px;
-      padding:16px;
-      color:var(--white);
-      font-weight:800;
-      font-size:14px;
+      justify-content:center;
+      overflow:hidden;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(73,197,182,.13), transparent 42%),
+        rgba(255,255,255,.04);
+    }
+
+    .produto-real img{
+      width:100%;
+      max-width:460px;
+      border-radius:26px;
+      object-fit:cover;
+      box-shadow:0 28px 70px rgba(0,0,0,.28);
     }
 
     .copy .title{
@@ -866,6 +825,10 @@
       .hero h1{
         font-size:54px;
       }
+
+      .produto-real img{
+        max-width:390px;
+      }
     }
 
     @media(max-width:768px){
@@ -942,13 +905,9 @@
         padding:18px;
       }
 
-      .mockup-top{
-        min-height:300px;
-        padding:26px;
-      }
-
-      .mockup-top h3{
-        font-size:34px;
+      .produto-real img{
+        max-width:100%;
+        border-radius:22px;
       }
 
       .quote-box{
@@ -1117,26 +1076,8 @@
       <div class="container">
         <div class="split">
 
-          <div class="mockup">
-            <div class="mockup-top">
-              <h3>Missão Abdômen Pra Vida</h3>
-              <p>Um guia prático para emagrecer com constância, equilíbrio e resultados que duram.</p>
-            </div>
-
-            <div class="mockup-list">
-              <div class="mockup-item">
-                <span>Estratégias de alimentação</span>
-                <span>✓</span>
-              </div>
-              <div class="mockup-item">
-                <span>Comportamento e constância</span>
-                <span>✓</span>
-              </div>
-              <div class="mockup-item">
-                <span>Desafio de 21 dias</span>
-                <span>✓</span>
-              </div>
-            </div>
+          <div class="mockup produto-real">
+            <img src="produto.JPG" alt="Missão Abdômen Pra Vida">
           </div>
 
           <div class="copy">
